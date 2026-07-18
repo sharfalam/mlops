@@ -1,7 +1,7 @@
 from flask import Flask, request
 import pickle
 
-#print("--- SCRIPT IS STARTING ---")
+print("--- SCRIPT IS STARTING ---")
 
 app = Flask(__name__)
 
